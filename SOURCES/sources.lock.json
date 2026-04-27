@@ -1,0 +1,42 @@
+{
+  "counts": {
+    "patches": 0,
+    "sources": 1,
+    "total": 1
+  },
+  "items": [
+    {
+      "dst_name": "IO-All-0.87.tar.gz",
+      "gost12": "69758dc7ddeb47436f22cd58819fa38beb5ef27cd39b909bf96357e272d003bd",
+      "index": 0,
+      "kind": "Source",
+      "pool_path": "IO-All-0.87.tar.gz",
+      "remote_url": "https://cpan.metacpan.org/authors/id/F/FR/FREW/IO-All-0.87.tar.gz",
+      "sha256": "54e21d250c0229127e30b77a3461e10077854ec244f26fb670f1b445ed4c4d5b",
+      "size": 77819,
+      "token": "https://cpan.metacpan.org/authors/id/F/FR/FREW/IO-All-0.87.tar.gz",
+      "wanted": "IO-All-0.87.tar.gz"
+    }
+  ],
+  "lock_format": 2,
+  "package": {
+    "dir": "perl-IO-All",
+    "dir_policy": "spec-basename",
+    "epoch": null,
+    "evr": "0.87-1",
+    "name": "perl-IO-All",
+    "release": "1",
+    "version": "0.87"
+  },
+  "rpmspec_context": {
+    "defines": [],
+    "with": [],
+    "without": []
+  },
+  "spec": {
+    "file": "perl-IO-All.spec",
+    "gost12": "243d49ed49c76adf80ecf9576044d7df34ee3f797c0be31fc9097a84f59e1338",
+    "preprocessed_sha256": "d34904e7e888bb7eba161997ae87004ac88ebcdd5548cd1f93178b8024e32465",
+    "sha256": "192a9dc8d8173afc11a6f9be4d07d293d1cfc48f157a14815ccdb3b8aeb5c609"
+  }
+}

@@ -1,0 +1,106 @@
+{
+  "cpe_candidates": [
+    {
+      "confidence": 0.15,
+      "cpe": "cpe:2.3:a:perl-io-all:perl-io-all:*:*:*:*:*:*:*:*",
+      "reason": "fallback package name"
+    }
+  ],
+  "dependencies_from_spec": {
+    "BuildRequires": [
+      "make",
+      "perl",
+      "perl(ExtUtils::MakeMaker)"
+    ],
+    "Requires": [
+      "perl(File::Copy)",
+      "perl(File::MimeInfo)",
+      "perl(File::Path)",
+      "perl(File::ReadBackwards)",
+      "perl(IO::Handle)",
+      "perl(Tie::File)",
+      "perl(warnings)"
+    ]
+  },
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "identifiers": {
+    "purl_rpm": "pkg:rpm/perl-IO-All@0.87-1"
+  },
+  "language_ecosystems": {
+    "pypi": {
+      "enabled": false,
+      "name": null,
+      "version": null
+    }
+  },
+  "last_diff_summary": {
+    "has_changes": false,
+    "sources_added": 0,
+    "sources_changed_same_name": 0,
+    "sources_removed": 0,
+    "spec_changed": false
+  },
+  "lock_sha256": "505c9439c3f7e25c6cc4e5ce217b75096fe011bc32b8ce34dcf4c0a9b11c4426",
+  "metadata_format": 2,
+  "package_dir": "perl-IO-All",
+  "package_dir_policy": "spec-basename",
+  "paths": {
+    "change_report": "METADATA/change-report.json",
+    "extra_gost_manifest": "SOURCES/sources.extra.gost",
+    "extra_sha256_manifest": "SOURCES/sources.extra.sha256",
+    "gost_manifest": "SOURCES/sources.gost",
+    "grype": null,
+    "lock": "SOURCES/sources.lock.json",
+    "openvex": null,
+    "sbom": "SBOM/sbom.cdx.json",
+    "sha256_manifest": "SOURCES/sources.sha256",
+    "sources_dir": "SOURCES",
+    "spec": "SPECS/perl-IO-All.spec",
+    "trivy": null,
+    "vulns_summary": null
+  },
+  "sources": {
+    "items": [
+      {
+        "dst_name": "IO-All-0.87.tar.gz",
+        "gost12": "69758dc7ddeb47436f22cd58819fa38beb5ef27cd39b909bf96357e272d003bd",
+        "index": 0,
+        "kind": "Source",
+        "pool_path": "IO-All-0.87.tar.gz",
+        "remote_url": "https://cpan.metacpan.org/authors/id/F/FR/FREW/IO-All-0.87.tar.gz",
+        "sha256": "54e21d250c0229127e30b77a3461e10077854ec244f26fb670f1b445ed4c4d5b",
+        "size": 77819,
+        "token": "https://cpan.metacpan.org/authors/id/F/FR/FREW/IO-All-0.87.tar.gz",
+        "wanted": "IO-All-0.87.tar.gz"
+      }
+    ],
+    "patches_total": 0,
+    "sources_total": 1,
+    "total": 1
+  },
+  "spec": {
+    "epoch": null,
+    "evr": "0.87-1",
+    "gost12": "243d49ed49c76adf80ecf9576044d7df34ee3f797c0be31fc9097a84f59e1338",
+    "license": "GPL-1.0-or-later OR Artistic-1.0-Perl",
+    "name_tag": "perl-IO-All",
+    "preprocessed_sha256": "d34904e7e888bb7eba161997ae87004ac88ebcdd5548cd1f93178b8024e32465",
+    "release": "1",
+    "sha256": "192a9dc8d8173afc11a6f9be4d07d293d1cfc48f157a14815ccdb3b8aeb5c609",
+    "summary": "IO::All Perl module",
+    "url": "https://metacpan.org/release/IO-All",
+    "version": "0.87"
+  },
+  "upstream_hints": {
+    "github": [],
+    "gitlab": [],
+    "hosts": [
+      "cpan.metacpan.org",
+      "metacpan.org"
+    ]
+  }
+}
